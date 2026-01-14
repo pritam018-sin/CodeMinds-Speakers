@@ -14,7 +14,6 @@ A premium, immersive web experience for high-end audio products. This project fe
 |----------------------|--------------|
 | ![Story](public/images/screenshot_story.png) | ![Contact](public/images/screenshot_contact.png) |
 
-> **Note:** Please add your screenshots to the `public` folder with the names `screenshot_home.png`, `screenshot_products.png`, etc., or update the paths above.
 
 ## 🚀 Features
 
